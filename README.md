@@ -16,17 +16,13 @@ The repository contains successive implementations in [Version 1.0](Version%201.
 
 ### Console versions (1.x)
 
-<p align="center">
-  <img src="screenshots/console-menu.webp" width="49%" alt="EasySave console main menu">
-  <img src="screenshots/console-language.webp" width="49%" alt="Language choice in the console version">
-</p>
+<p align="center"><img src="screenshots/console-menu.webp" width="88%" alt="EasySave console main menu"></p>
+<p align="center"><img src="screenshots/console-language.webp" width="88%" alt="Language choice in the console version"></p>
 <p align="center">
   <img src="screenshots/cryptosoft-console.webp" width="60%" alt="CryptoSoft encryption tool in the console">
 </p>
 
 ### Graphical versions (2.0 and 3.0)
 
-<p align="center">
-  <img src="screenshots/gui-v2.webp" width="49%" alt="EasySave 2.0 graphical interface with its navigation menu">
-  <img src="screenshots/gui-v3.webp" width="49%" alt="EasySave 3.0 graphical interface in French with the socket module">
-</p>
+<p align="center"><img src="screenshots/gui-v2.webp" width="60%" alt="EasySave 2.0 graphical interface with its navigation menu"></p>
+<p align="center"><img src="screenshots/gui-v3.webp" width="88%" alt="EasySave 3.0 graphical interface in French with the socket module"></p>
